@@ -50,7 +50,7 @@ I enjoy designing scalable backend systems, building end-to-end web applications
 
 * 🚀 Building **TripMitra**, an AI-powered travel planning platform
 * 🌱 Learning **TensorFlow**, **PyTorch**, **Deep Learning**, and **Transformer Architectures**
-* 🤖 Working with **Scikit-learn**, **XGBoost**, **NumPy**, **Pandas**, **OpenCV**, and **FastAPI**
+* 🤖 Working with **Scikit-learn**, **XGBoost**, **NumPy**, **Pandas**
 * 💡 Interested in **Full Stack Development**, **Backend Engineering**, **Machine Learning**, and **System Design**
 * 🎯 Working towards building production-ready AI-powered software
 
@@ -60,11 +60,10 @@ I enjoy designing scalable backend systems, building end-to-end web applications
 
 | Category                     | Technologies                                                                                                                 |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| 💻 **Programming Languages** | C++, Python, C, JavaScript, TypeScript, SQL                                                                                  |
+| 💻 **Programming Languages** | C++, Python, C, JavaScript, SQL                                                                                  |
 | 🎨 **Frontend**              | React, HTML5, CSS3                                                                                                           |
 | ⚙️ **Backend**               | Node.js, Express.js, REST APIs                                                                                               |
-| 🗄️ **Databases**            | MongoDB, MySQL                                                                                                               |
-| 🤖 **Machine Learning & AI** | TensorFlow, PyTorch, Scikit-learn, XGBoost, NumPy, Pandas, OpenCV                                                            |
+| 🗄️ **Databases**            | MongoDB, MySQL                                                                                                                |
 | 🧠 **Core Computer Science** | Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks |
 | 🛠 **Developer Tools**       | Git, GitHub, VS Code, Postman                                                                                                |
 
